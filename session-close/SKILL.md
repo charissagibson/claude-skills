@@ -272,7 +272,7 @@ Then include:
 
 Recommend starting a fresh conversation.  A handover happens when the current one has become a poor place to keep working.
 
-**"Run next session prompt."**  When the user says this (or "run the next session prompt", "start from the prompt"), find the prompts folder named in the project instructions, list it, and open the one prompt outside `superseded/` (on a shared project, the user's own current prompt, plus anything addressed to them or to all).  Read it in full and follow it, starting with what it says to read.  If there's no current prompt, or more than one, say so and ask; don't guess from filenames.  Before starting the work, confirm the prompt is still current: check whether anything it says is outstanding has since been done.
+**"Run next session prompt."**  When the user says this (or "run the next session prompt", "start from the prompt"), find the prompts folder named in the project instructions, list it, and open the one prompt outside `superseded/` (on a shared project, the user's own current prompt, plus anything addressed to them or to all).  Read it in full and follow it, starting with what it says to read.  If there's no current prompt, or more than one, say so and ask; don't guess from filenames.  Once it's open, rename the chat after it, `<Project> <NNN> - <focus>` (for example "Travel 004 - Lisbon trip"), where the app allows it, so sessions aren't all called "Next session prompt".  Before starting the work, confirm the prompt is still current: check whether anything it says is outstanding has since been done.
 
 ## Conventions worth keeping
 
