@@ -202,6 +202,8 @@ Four gates, all of them, before proposing one:
 - **Where a skill exists in more than one copy**, update every copy in the same pass and say who needs to re-install it.
 - **A declined suggestion comes back next time.**  On the third raising, stop offering it as a tweak and raise it as a finding: either the instructions aren't being read, or the reason for declining should be recorded so it stops coming back.
 
+**Frustration log.**  Where the instructions name one, check before closing that every correction or sign of frustration in this session has its line, with the fix made or "none yet", and add any that are missing.  The line is written when it happens; this is the safety net.  Where there isn't a log, offer one once: one line per correction, kept across all projects, and reviewed monthly so patterns reach the skill they belong in.  Never log from areas the instructions mark as private.
+
 ## Step 10: verify, and distrust a clean result
 
 Read the changed-line report.  Every line should be one you meant to change.
