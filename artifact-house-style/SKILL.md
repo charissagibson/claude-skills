@@ -1,9 +1,9 @@
 ---
-name: charissa-artifacts
-description: "Charissa Gibson's house style for HTML artifacts and shareable pages: a home page of topic cards with a Home button on every other page, a very large heading for the current page, dark teal with orange key-word underlines, hover tips, copy buttons and plain, warm writing.  Use whenever building or restyling an artifact, page, guide, cheat sheet, explainer, kit or dashboard for the user, even if they don't name the theme.  Takes precedence over generic artifact design defaults."
+name: artifact-house-style
+description: "A house style for HTML artifacts and shareable pages: a home page of topic cards with a Home button on every other page, a very large heading for the current page, dark teal with orange key-word underlines, hover tips, copy buttons and plain, warm writing.  Use whenever building or restyling an artifact, page, guide, cheat sheet, explainer, kit or dashboard for the user, even if they don't name the theme.  Takes precedence over generic artifact design defaults."
 ---
 
-# Charissa's artifacts
+# Artifact house style
 
 The house style Charissa Gibson set on 2 Dec 2026 while building "Claude Cheat Sheets" for her friends and family, shared so you can use it too.  The user's words override this skill, and this skill overrides generic design defaults.  Where it says "she" or "her", that's the original design choice; where it says "the user", ask yours.
 

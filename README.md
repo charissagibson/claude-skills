@@ -37,7 +37,7 @@ I built [living-reconciliation](https://github.com/charissagibson/living-reconci
 
 A small one.  Calendar connectors often return times in UTC, and Claude will happily show them that way.  This makes Claude detect the local zone each session, convert UTC times, and label the zone it used, so a wrong guess is obvious and easy to correct.  It shows how little a skill needs to be to remove an annoyance that keeps coming back.
 
-## charissa-artifacts
+## artifact-house-style
 
 My house style for the pages Claude builds for me: guides, cheat sheets, explainers, kits.  Left to its defaults, Claude gives you a wall of text that "just looks like md files".  This gives every page the same shape: a home page of cards instead of a reading order, a very large heading so you always know where you are, dark teal with orange underlines on the words that matter, tooltips instead of "see below", and a copy button on anything you're meant to paste.
 
